@@ -1,0 +1,44 @@
+OMARCHY COMMAND CENTER — PROPRIETARY SOFTWARE LICENSE
+
+Copyright (c) 2026 Paul Moore (MooreCore Technologies). All rights reserved.
+
+1. OWNERSHIP. The software, source code, object code, documentation, designs,
+   user interface, graphics, names and marks "Omarchy Command Center" and
+   "OCC-51", and all associated materials (the "Software") are the exclusive
+   property of Paul Moore and are protected by United States copyright law and
+   international treaties.
+
+2. NO LICENSE GRANTED. This is NOT open-source software. No license, express
+   or implied, is granted to any person to use, copy, clone, fork, download,
+   modify, merge, publish, distribute, sublicense, sell, reverse engineer,
+   decompile or create derivative works of the Software, in whole or in part,
+   by any means or in any medium, without the prior written permission of the
+   copyright holder.
+
+3. SHOWCASE MATERIALS. Public pages, screenshots and technical descriptions
+   are published solely for informational and portfolio purposes. Their
+   publication does not grant any right in the Software. Viewing them in a
+   web browser is permitted; any other reproduction is prohibited.
+
+4. REPOSITORY ACCESS. The presence of any portion of the Software on GitHub
+   or any other platform, including any platform feature that technically
+   permits forking or cloning, does not constitute permission to fork, clone,
+   copy or use it. GitHub's Terms of Service grant other users only the
+   limited rights described there for public content; no further rights are
+   granted.
+
+5. THIRD-PARTY COMPONENTS. Third-party libraries invoked by the Software
+   (e.g. FastAPI, GTK, OpenRGB) remain under their own licenses and are not
+   distributed as part of this repository.
+
+6. NO WARRANTY. THE SOFTWARE CONTROLS COOLING AND LIGHTING HARDWARE AND IS
+   PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT SHALL THE
+   COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+   INCLUDING HARDWARE DAMAGE, ARISING FROM ANY USE OF THE SOFTWARE.
+
+7. TRADEMARKS. Alienware and Area-51 are trademarks of Dell Inc. Omarchy,
+   Arch Linux, Hyprland, OpenRGB, Tailscale, Prometheus, Grafana, Ollama,
+   Claude and watsonx are trademarks of their respective owners. This project
+   is independent and is not affiliated with or endorsed by any of them.
+
+Licensing enquiries: paulmmoore3416@gmail.com
